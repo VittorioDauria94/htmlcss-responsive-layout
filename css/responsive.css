@@ -1,0 +1,84 @@
+/* Soluzione qui */
+@media screen and (min-width: 768px) {
+    #topbar {
+        justify-content: flex-start;
+    }
+
+    main {
+        padding: 40px
+    }
+
+    .recipe-origin {
+        display: inline;
+    }
+
+    .recipe-name {
+        font-size: 1.8rem;
+    }
+
+    .quick-notes ul {
+        display: flex;
+        flex-wrap: wrap;
+
+    }
+
+    .quick-notes ul li {
+        width: calc(100% / 3);
+    }
+
+    .social-networks .btn {
+        flex-grow: 1;
+    }
+
+    .ads {
+        display: block;
+    }
+
+    .presentation img {
+        float: left;
+        margin-right: 10px;
+    }
+
+}
+
+@media screen and (min-width: 992px) {
+
+    .recipe-name {
+        font-size: 2.5rem;
+    }
+
+    .quick-notes ul {
+        display: block;
+
+    }
+
+    .recipe-card {
+        display: flex;
+    }
+
+    .recipe-video {
+        width: 70%;
+    }
+
+    .recipe-info {
+        width: 30%;
+    }
+
+    .quick-notes ul li {
+        width: 100%;
+    }
+
+    .social-networks .label {
+        display: inline;
+    }
+
+    footer {
+        display: flex;
+        text-align: left;
+        justify-content: space-between;
+    }
+
+    .recipe-video {
+        height: 35vw;
+    }
+}
