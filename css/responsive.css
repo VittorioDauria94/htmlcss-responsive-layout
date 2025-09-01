@@ -1,4 +1,18 @@
 /* Soluzione qui */
+
+/* Modalità Large Mobile (576px) */
+@media screen and (min-width: 576px) {
+    .presentation img {
+        float: left;
+        margin-right: 10px;
+    }
+
+    .social-networks .btn {
+        flex-grow: 1;
+    }
+}
+
+/* Modalità Tablet (sopra i 768px) */
 @media screen and (min-width: 768px) {
     #topbar {
         justify-content: flex-start;
@@ -26,21 +40,24 @@
         width: calc(100% / 3);
     }
 
+    /* eliminato poichè presente nel bonus
     .social-networks .btn {
         flex-grow: 1;
-    }
+    } */
 
     .ads {
         display: block;
     }
 
+    /* eliminato poichè prensente nel bonus
     .presentation img {
         float: left;
         margin-right: 10px;
-    }
+    } */
 
 }
 
+/* Modalità Desktop(sopra i 992px) */
 @media screen and (min-width: 992px) {
 
     .recipe-name {
